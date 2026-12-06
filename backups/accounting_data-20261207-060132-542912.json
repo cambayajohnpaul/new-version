@@ -1,0 +1,14 @@
+{
+  "entries": [
+    {
+      "date": "2026-12-07",
+      "debit": "Accounts Receivable",
+      "credit": "Equipment",
+      "amount": "5000.00",
+      "desc": "",
+      "adj": false,
+      "datetime": "2026-12-07T06:01:18.916516"
+    }
+  ],
+  "custom": {}
+}
